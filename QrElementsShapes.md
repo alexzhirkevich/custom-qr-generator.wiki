@@ -14,8 +14,8 @@ data class QrElementsShapes(
 
 | Property | Description |
 | --- | --- |
-| `darkPixel ` | Shape of the dark QR code pattern pixels |
-| `lightPixel ` | Shape of the light QR code pattern pixels |
-| `frame ` | Shape of the QR code eye frame |
-| `ball ` | Shape of the QR code eye ball |
-| `highlighting ` | Shape of the QR code highlighting |
+| [`darkPixel`](/alexzhirkevich/custom-qr-generator/wiki/QrPixelShape) | Shape of the dark QR code pattern pixels |
+| [`lightPixel`](/alexzhirkevich/custom-qr-generator/wiki/QrPixelShape) | Shape of the light QR code pattern pixels |
+| [`frame`](/alexzhirkevich/custom-qr-generator/wiki/QrFrameShape) | Shape of the QR code eye frame |
+| [`ball`](/alexzhirkevich/custom-qr-generator/wiki/QrBallShape) | Shape of the QR code eye ball |
+| [`highlighting`](/alexzhirkevich/custom-qr-generator/wiki/QrHighlightingShape) | Shape of the QR code highlighting |
