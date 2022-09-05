@@ -12,6 +12,8 @@ data class QrColors(
 )
 ```
 
+# Properties
+
 | Property | Description |
 | --- | --- |
 | `light` | Colour of the light QR code pixels |
