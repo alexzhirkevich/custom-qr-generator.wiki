@@ -15,4 +15,4 @@ fun interface QrFrameShape : QrShapeModifier
 
 # Comments
 
-Any [`QrShapeModifier`](/alexzhirkevich/custom-qr-generator/wiki/QrShapeModifier) can be converted to `QrFrameShape ` using `QrShapeModifier.asFrameShape ` function
+Any [`QrShapeModifier`](/alexzhirkevich/custom-qr-generator/wiki/QrShapeModifier) can be converted to `QrFrameShape` using `QrShapeModifier.asFrameShape` function
