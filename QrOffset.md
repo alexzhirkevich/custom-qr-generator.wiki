@@ -9,5 +9,5 @@ data class QrOffset(
 
 | Property | Description |
 | --- | --- |
-| `val x: Float` | Horizontal shift of the QR code pattern. Must be from `-1f` to `1f` |
-| `val y: Float` | Vertical shift of the QR code pattern. Must be from `-1f` to `1f` |
+| `x` | Horizontal shift of the QR code pattern. Must be from `-1f` to `1f` |
+| `y` | Vertical shift of the QR code pattern. Must be from `-1f` to `1f` |
