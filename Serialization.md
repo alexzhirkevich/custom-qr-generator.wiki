@@ -1,4 +1,4 @@
-[`QrOptions`](/alexzhirkevich/custom-qr-generator/wiki/QrOptions) and [`QrData`](/alexzhirkevich/custom-qr-generator/wiki/QrData) can be serialized using kotlinx-serialization (actually any class
+[`QrOptions`](/alexzhirkevich/custom-qr-generator/wiki/QrOptions) and [`QrData`](/alexzhirkevich/custom-qr-generator/wiki/QrData) can be serialized using [kotlinx-serialization](https://github.com/Kotlin/kotlinx.serialization) (actually any class
 from style package can be serialized). All options and QrData classes have `@Serializable` annotation.
 Every class with interface preperties (or property interfaces themselve) have companion object with
 `defaultSerializersModule` property. It provides kotlinx-serialization `SerializersModule` that
