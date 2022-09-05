@@ -26,3 +26,7 @@ fun interface QrData {
 | `QrData.YouTube` |  |
 | `QrData.Event` | Calendar event |
 | `QrData.GooglePlay` | Google Play Store |
+
+# Comments
+
+Default implementations does not validate input data.
