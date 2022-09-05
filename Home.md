@@ -19,3 +19,5 @@ Custom QR generator Wiki.
 > * [DSL](/alexzhirkevich/custom-qr-generator/wiki/DSL)
 * [QrData](/alexzhirkevich/custom-qr-generator/wiki/QrData)
 * [QrCodeGenerator](/alexzhirkevich/custom-qr-generator/wiki/QrCodeGenerator)
+* [Customization](/alexzhirkevich/custom-qr-generator/wiki/Customization)
+* [Serialization](/alexzhirkevich/custom-qr-generator/wiki/Serialization)
