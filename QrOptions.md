@@ -15,6 +15,8 @@ data class QrOptions(
 ) 
 ```
 
+# Properties
+
 | Property | Description |
 | --- | --- |
 | `width` | Width of the output QR code image in pixels |
@@ -28,4 +30,5 @@ data class QrOptions(
 | `codeShape` | Shape of the QR code pattern |
 | `errorCorrectionLevel` | Level of QR code error correction. Allows some parts of QR code to be damaged or used for the logo. |
 
+# Comments
 Should be created using ```QrOptions.Builder``` class or ```createQrOptions``` DSL build function.
