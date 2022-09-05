@@ -1,6 +1,6 @@
 Custom QR generator Wiki.
 
-* [QrOptions](/QrOptions)
+* [QrOptions](/alexzhirkevich/custom-qr-generator/wiki/QrOptions)
 > * [QrOffset](#QrOffset)
 > * [QrColors](#QrColors)
 > * [QrLogo](#QrLogo)
