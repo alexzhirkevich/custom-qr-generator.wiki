@@ -1,4 +1,3 @@
-# QrOptions
 Used to apply visual styles for QR code.
 
 ```kotlin
