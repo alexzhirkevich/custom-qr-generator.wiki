@@ -10,6 +10,8 @@ data class QrElementsShapes(
 )
 ```
 
+# Properties
+
 | Property | Description |
 | --- | --- |
 | `darkPixel ` | Shape of the dark QR code pattern pixels |
