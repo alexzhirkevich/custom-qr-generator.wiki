@@ -13,3 +13,7 @@ fun interface QrBallShape : QrShapeModifier
 | `QrBallShape.Circle` | Circle shape |
 | `QrBallShape.Rhombus` | Rhombus shape |
 | `QrBallShape.RoundCorners` | Rounded corners shape |
+
+# Comments
+
+Any [`QrShapeModifier`](/alexzhirkevich/custom-qr-generator/wiki/QrShapeModifier) can be converted to `QrBallShape` using `QrShapeModifier.asBallShape` function
