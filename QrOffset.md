@@ -7,6 +7,8 @@ data class QrOffset(
 )
 ```
 
+# Properties
+
 | Property | Description |
 | --- | --- |
 | `x` | Horizontal shift of the QR code pattern. Must be from `-1f` to `1f` |
