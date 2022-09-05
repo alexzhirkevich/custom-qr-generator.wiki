@@ -16,9 +16,9 @@ data class QrColors(
 
 | Property | Description |
 | --- | --- |
-| `light` | Colour of the light QR code pixels |
-| `dark` | Colour of the dark QR code pixels |
-| `frame` | Colour of the QR code eye frame |
-| `ball` | Colour of the QR code eye ball |
-| `highlighting` | Colour of the dark QR code pattern highlighting. Applied on top of background, below pattern |
+| [`light`](/alexzhirkevich/custom-qr-generator/wiki/QrColor) | Colour of the light QR code pixels |
+| [`dark`](/alexzhirkevich/custom-qr-generator/wiki/QrColor) | Colour of the dark QR code pixels |
+| [`frame`](/alexzhirkevich/custom-qr-generator/wiki/QrColor) | Colour of the QR code eye frame |
+| [`ball`](/alexzhirkevich/custom-qr-generator/wiki/QrColor) | Colour of the QR code eye ball |
+| [`highlighting`](/alexzhirkevich/custom-qr-generator/wiki/QrColor) | Colour of the dark QR code pattern highlighting. Applied on top of background, below pattern |
 | `symmetry` | If symmetry is true, all QR code eyes will be painted the same way. Otherwise, painting can be mirrored |
