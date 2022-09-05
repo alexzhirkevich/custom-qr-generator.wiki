@@ -9,6 +9,7 @@ Custom QR generator Wiki.
 > * [QrElementsShapes](/alexzhirkevich/custom-qr-generator/wiki/QrElementsShapes)
 > * [QrShape](/alexzhirkevich/custom-qr-generator/wiki/QrShape)
 > * [QrErrorCorrectionLevel](/alexzhirkevich/custom-qr-generator/wiki/QrErrorCorrectionLevel)
+> * [DrawableSource](/alexzhirkevich/custom-qr-generator/wiki/DrawableSource)
 > * [DSL](/alexzhirkevich/custom-qr-generator/wiki/DSL)
 * [QrData](/alexzhirkevich/custom-qr-generator/wiki/QrData)
 * [QrCodeGenerator](/alexzhirkevich/custom-qr-generator/wiki/QrCodeGenerator)
