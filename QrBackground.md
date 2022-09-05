@@ -9,6 +9,7 @@ data class QrBackground(
 )
 ```
 
+#Properties
 
 | Property | Description |
 | --- | --- |
