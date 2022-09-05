@@ -11,6 +11,8 @@ data class QrLogo(
 )
 ```
 
+# Properties
+
 | Property | Description |
 | --- | --- |
 | `drawable` | Logo image represented as a source of android `Drawable` |
@@ -19,42 +21,3 @@ data class QrLogo(
 | `shape` | Shape of the logo. Applied both to image and padding |
 | `scale` | Way of resizing image to the appropriate size |
 | `backgroundColor` | Color of the code background. Applied below image |
-
-# QrLogoPadding
-Style of the logo padding
-
-```kotlin
-interface QrLogoPadding {
-
-    val value : Float
-
-    val shouldApplyAccuratePadding : Boolean
-
-    fun apply(
-        matrix: QrCodeMatrix, 
-        logoSize: Int, 
-        logoPos : Int,
-        logoShape: QrLogoShape
-    )
-
-```
-
-| Property | Description |
-| --- | --- |
-| `value` | Size of padding relative to logo size |
-| `shouldApplyAccuratePadding` | Should ```Accurate``` padding be applied on top of this padding |
-
-Methods:
-
-```kotlin
-fun apply(matrix: QrCodeMatrix, logoSize: Int, logoPos : Int, logoShape: QrLogoShape)
-
-```
-
-* Apply padding to the `QrCodeMatrix`
-
-| Default values | Description |
-| --- | --- |
-| `QrLogoPadding.Empty` | Empty logo padding. Some QR code pixels can be visible through the logo, if it has transparent parts |
-| `QrLogoPadding.Accurate` | Accurate logo padding shape. Some QR code pattern pixels can be cut |
-| `QrLogoPadding.Natural` | Similar to accurate, but all cute pixels will be fully removed |
