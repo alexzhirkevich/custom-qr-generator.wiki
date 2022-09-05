@@ -13,12 +13,12 @@ data class QrLogo(
 
 | Property | Description |
 | --- | --- |
-| `val drawable : DrawableSource ` | Logo image represented as a source of android `Drawable` |
-| `val size : Float ` | Size of the logo relative to QR code actual pattern size. Should be from `0f` to `.333f`. Otherwise, code can be unreadable |
-| `val padding : QrLogoPadding ` | Style of the logo padding |
-| `val shape : QrLogoShape ` | Shape of the logo. Applied both to image and padding |
-| `val scale : BitmapScale ` | Way of resizing image to the appropriate size |
-| `val backgroundColor : QrColor ` | Color of the code background. Applied below image |
+| `drawable` | Logo image represented as a source of android `Drawable` |
+| `size` | Size of the logo relative to QR code actual pattern size. Should be from `0f` to `.333f`. Otherwise, code can be unreadable |
+| `padding` | Style of the logo padding |
+| `shape` | Shape of the logo. Applied both to image and padding |
+| `scale` | Way of resizing image to the appropriate size |
+| `backgroundColor` | Color of the code background. Applied below image |
 
 # QrLogoPadding
 Style of the logo padding
@@ -41,14 +41,17 @@ interface QrLogoPadding {
 
 | Property | Description |
 | --- | --- |
-| `val value : Float` | Size of padding relative to logo size |
-| `val shouldApplyAccuratePadding : Boolean` | Should ```Accurate``` padding be applied on top of this padding |
+| `value` | Size of padding relative to logo size |
+| `shouldApplyAccuratePadding` | Should ```Accurate``` padding be applied on top of this padding |
+
+Methods:
 
 ```kotlin
- fun apply
+fun apply(matrix: QrCodeMatrix, logoSize: Int, logoPos : Int, logoShape: QrLogoShape)
+
 ```
 
-Apply padding to the `QrCodeMatrix`
+* Apply padding to the `QrCodeMatrix`
 
 | Default values | Description |
 | --- | --- |
