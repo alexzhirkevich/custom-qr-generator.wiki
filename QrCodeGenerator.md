@@ -43,5 +43,5 @@ Generator can be created using the following function:
 fun QrCodeGenerator(
     context: Context,
     threadPolicy: ThreadPolicy = ThreadPolicy.SingleThread
-)
+) : QrCodeGenerator
 ```
