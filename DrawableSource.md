@@ -31,4 +31,4 @@ It is `fun interface`. So, if you have direct `Drawable` instance, it can be eas
 val source = DrawableSource { drawable }
 ```
 
-[Serialization](alexzhirkevich/custom-qr-generator/wiki/Serialization) will not work for this example
+[Serialization](/alexzhirkevich/custom-qr-generator/wiki/Serialization) will not work for this example
