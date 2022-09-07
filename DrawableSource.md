@@ -19,9 +19,9 @@ Get drawable using `context`
 
 | Implementation | Description |
 | --- | --- |
-| `Empty` | Represents lack of `Drawable` |
-| `Resource` | Get drawable from app drawable resources |
-| `File` | Get drawable from android file system. App must have permission to read this file |
+| `DrawableSource.Empty` | Represents lack of `Drawable` |
+| `DrawableSource.Resource` | Get drawable from app drawable resources |
+| `DrawableSource.File` | Get drawable from android file system. App must have permission to read this file |
 
 # Comments
 
